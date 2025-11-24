@@ -93,11 +93,11 @@ def list_models():
         return {
             "models": [
                 {
-                    "name": model['name'],
-                    "size": model.get('size', 'unknown'),
-                    "modified": model.get('modified_at', 'unknown')
+                    "name": model.model,
+                    "size": model.size,
+                    "modified": str(model.modified_at)
                 }
-                for model in models['models']
+                for model in models.models
             ]
         }
     except Exception as e:
