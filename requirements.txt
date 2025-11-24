@@ -1,0 +1,22 @@
+# Ollama Tutorial - Complete Course Dependencies
+# Python 3.11+ required
+
+# Ollama API client
+ollama>=0.1.0
+
+# Web frameworks
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+streamlit>=1.28.0
+
+# HTTP client
+requests>=2.31.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Data handling
+python-multipart>=0.0.6
+
+# Additional utilities
+rich>=13.7.0
